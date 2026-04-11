@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi there, I'm Nikita Yogi! 👋
 
-<!--
-**nikita-yogi/nikita-yogi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 👩‍💻 About Me
+- 🔭 I’m currently working on **[DISHA]**
+- 🌱 I’m currently learning **React and Advanced Git**
+- ⚡ Fun fact: **I love to explore new technologies!**
 
-Here are some ideas to get you started:
+### 🛠 Tech Stack
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📊 GitHub Stats
+![Nikita's GitHub stats](https://github-readme-stats.vercel.app/api?username=nikita-yogi&show_icons=true&theme=radical)
+
+---
+📫 **How to reach me:** [https://www.linkedin.com/in/nikita-yogi/]
