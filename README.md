@@ -1,7 +1,7 @@
 # Hi there, I'm Nikita Yogi! 👋
 
 ### 👩‍💻 About Me
-- 🔭 I’m currently working on **[DISHA]**
+- 🔭 I’m currently working on **[VinoStock]**
 - 🌱 I’m currently learning **React and Advanced Git**
 - ⚡ Fun fact: **I love to explore new technologies!**
 
